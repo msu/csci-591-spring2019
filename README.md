@@ -177,8 +177,7 @@ you to do so.  You can find some resources for getting started with latex (and
 for making figures, and keeping all those files safe with git) in the [student
 resources repo](https://github.com/compTAG/student-resources).
 
-I encourage collaboration, see [collaboration](#collaboration) for
-details.
+I encourage collaboration, see collaboration section for details.
 
 ## Discussion Board
 
