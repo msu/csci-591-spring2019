@@ -179,7 +179,7 @@ resources repo](https://github.com/compTAG/student-resources).
 
 I encourage collaboration, see collaboration section for details.
 
-## Discussion Board
+### Discussion
 
 Group discussions, questions, and announcements will take place using Slack. It
 is okay to send me a direct message or email if you have a question that you feel
@@ -195,7 +195,7 @@ projects.  Feel free to hop on #general and say "Hi!" to the group.  Feel free
 to poke into various public groups, listen quietly or get involved in the
 conversation.
 
-## Collaboration
+### Collaboration
 
 Collaboration IS encouraged, however, all submitted individual work must be your
 own and you must acknowledge your collaborators at the beginning of the
@@ -230,14 +230,14 @@ By participating in this class, you agree to abide by the [student code of
 conduct](http://www.montana.edu/policy/student_conduct/).  Please review the
 policy.
 
-## Classroom Etiquette
+### Classroom Etiquette
 
 Except for note taking and coding, please keep electronic devices off during
 class, they can be distractions to other students. Disruptions to the class will
 result in you being asked to leave the lecture and will negatively impact your
 grade.
 
-## Special needs information
+### Special needs information
 
 If you have a documented disability for which you are or may be requesting an
 accommodation(s), you are encouraged to contact me and Disabled
