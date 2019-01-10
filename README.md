@@ -1,0 +1,243 @@
+# Computational Geometry: CSCI 591
+
+**NOTE: This is a live document and is subject to change throughout the
+semester.**
+
+Spatial data is everywhere.  How do we organize that data so that it can be
+efficiently processed?  Moreover, how can we extract meaning out of this data?
+Computational Geometry provides tools for solving these questions.  In this
+class, we will study convex hulls, Delauney triangulations, Voronoi diagrams,
+graph drawing, meshing, spatial decompositions, and many other geometric
+techniques.  In addition, we will have opportunities to apply the techniques to
+real world problems.
+
+The techniques of computational geometry are very useful!  Indeed, they are part
+of the algorithmic foundations of Graphics, Visualization, Data Mining,
+Databases, Sensor Networks, Machine Learning, and Geographic Information
+Systems.  They are also integral to simulation techniques used by Engineering,
+Computational Physics and Biology... just to name a few.
+
+## Meeting Times
+
+Tue, Thurs 12:15 - 13:30 412 Roberts Hall
+
+## Instructor
+
+David L. Millman, Ph.D.
+
+**Email**: david.millman@montana.edu
+
+**Office hours**: Mon 12:30 - 13:20, Thurs 15:00-15:50, or by appointment
+
+**Office**: Barnard Hall 359
+
+**Github**: [dlm](https://github.com/dlm)
+
+**Bitbucket**: [david_millman](https://bitbucket.org/david_millman/)
+
+
+## Textbooks
+
+Required:
+
+* [Computational Geometry: Algorithms and
+  Applications](https://link.springer.com/book/10.1007%2F978-3-540-77974-2) by
+  Mark de Berg, Otfried Cheong, Marc van Kreveld, Mark Overmars (CGAA in reading below).
+
+Optional but recommended:
+
+* [David Mount's lecture
+  notes](http://www.cs.umd.edu/class/fall2014/cmsc754/Lects/cmsc754-fall14-lects.pdf) (DMLN in reading below)
+* [Discrete and Computational
+  Geometry](https://press.princeton.edu/titles/9489.html) by Satyan L. Devadoss
+  and Joseph O'Rourke
+* [Computational Geometry in C (Second
+  Edition)](https://cs.smith.edu/~jorourke/books/compgeom.html) by Joseph
+  O'Rourke
+
+## Class schedule
+
+The lecture schedule is subject to change throughout the semester, but here is
+the current plan. Assignments and due dates will be updated as they're assigned
+in class.
+
+### Jan
+
+| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
+| 1/10 | Intro                                                                             |                                |                                | DMLN L1, CGAA Ch 1                         |
+|      |                                                                                   |                                |                                |                                            |
+| 1/15 | Convex Hull                                                                       |                                |                                | DMLN L2, CGAA Ch 1.1                       |
+| 1/17 | Convex Hull                                                                       | Homework 1                     |                                | DMLN L3                                    |
+|      |                                                                                   |                                |                                |                                            |
+| 1/22 |                                                                                   |                                |                                |                                            |
+| 1/24 |                                                                                   |                                | Homework 1                     |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 1/29 |                                                                                   | Homework 2                     |                                |                                            |
+| 1/31 |                                                                                   |                                |                                |                                            |
+
+### Feb
+
+| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
+| 2/05 |                                                                                   |                                | Homework 2                     |                                            |
+| 2/07 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 2/12 | Exam 1                                                                            | Homework 3                     |                                |                                            |
+| 2/14 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 2/19 |                                                                                   |                                | Homework 3                     |                                            |
+| 2/21 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 2/26 |                                                                                   | Homework 4                     |                                |                                            |
+| 2/28 |                                                                                   |                                |                                |                                            |
+
+### March
+
+| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
+| 3/05 |                                                                                   |                                | Homework 4                     |                                            |
+| 3/07 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 3/12 | Exam 2                                                                            |                                |                                |                                            |
+| 3/14 |                                                                                   | Homework 5                     |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 3/19 | NO CLASS (SPRING BREAK)                                                           |                                |                                |                                            |
+| 3/21 | NO CLASS (SPRING BREAK)                                                           |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 3/26 |                                                                                   |                                |                                |                                            |
+| 3/28 |                                                                                   |                                | Homework 5                     |                                            |
+
+### April
+
+| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
+| 4/02 |                                                                                   | Homework 6                     |                                |                                            |
+| 4/04 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 4/09 |                                                                                   |                                | Homework 6                     |                                            |
+| 4/11 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 4/16 |                                                                                   | Homework 7                     |                                |                                            |
+| 4/18 |                                                                                   |                                |                                |                                            |
+|      |                                                                                   |                                |                                |                                            |
+| 4/23 |                                                                                   |                                | Homework 7                     |                                            |
+| 4/25 |                                                                                   |                                |                                |                                            |
+
+### April
+
+| 5/02 | (Finals week) 12:00-13:50                                                         |                                |                                |                                            |
+
+### Potential Upcoming Topics:
+
+* Week 2: Line Segment Intersections
+* Week 3: Polygon Triangulations
+* Week 4: Point Location
+* Week 5: Voronoi Diagrams & Delauney Triangulations
+* Week 6: Model of Computation/Geometric Robustness
+* Week 7: Point/Line Duality
+* Week 8: Cake Cutting
+* Week 9: Line Arrangements
+* Week 10: Range queries
+* Week 11: Approximate Nearest Neighbors
+* Week 12: Randomized Incremental Constructions
+* Week 13: Curve & Surface Reconstruction
+* Week 14: Final Group Presentations
+
+## Evaluation
+
+Your grade for this class will be determined by:
+
+* 30% Group Project
+* 40% Homework (lowest homework is dropped)
+* 15% Exam 1
+* 15% Exam 2
+
+
+## Policies
+
+### Attendance
+
+Attendance in class with not be taken but students are responsible for all
+material covered in class.  Attendance is strongly recommended.
+
+### Assignments
+
+There will be regular homework assignments (about every other week) consisting
+of written problems (and possibly a few coding exercises).  Homeworks will be
+posted in the schedule.  Solutions should be submitted as a PDF on Brightspace.
+(The tool that I use for grading papers only works with PDFs, so any file format
+other than PDF will receive a 0.) Homework is due at 23:59 on the due date. Late
+homework will not be accepted.
+
+You do NOT need to write up your solutions with LaTex, but I highly encourage
+you to do so.  You can find some resources for getting started with latex (and
+for making figures, and keeping all those files safe with git) in the [student
+resources repo](https://github.com/compTAG/student-resources).
+
+I encourage collaboration, see [collaboration](#collaboration) for
+details.
+
+## Discussion Board
+
+Group discussions, questions, and announcements will take place using Slack. It
+is okay to send me a direct message or email if you have a question that you feel
+is not appropriate to share with the class.  If, however, you send me an message
+with a question for which the response would be useful to the rest of the class,
+I will likely ask you to post publicly.
+
+We will use the Computational Topology and Geometry (CompTaG) [slack group](
+https://join.slack.com/t/tda-at-msu/shared_invite/enQtMjk4NDIwMjY2MDY2LTNhYTYwOWRjNWM3ZGU2MzdlODFkOTA5MzNiNTFmMDQyZTc2NzkxNGNjMjlmZGFjZGZlNmEyYTE2MjBhMGFhMjE).
+Please join the group and join the #csci-591-sp19 channel.  There are lots of other
+discussions and announcements going on in the group for various CompTaG
+projects.  Feel free to hop on #general and say "Hi!" to the group.  Feel free
+to poke into various public groups, listen quietly or get involved in the
+conversation.
+
+## Collaboration
+
+Collaboration IS encouraged, however, all submitted individual work must be your
+own and you must acknowledge your collaborators at the beginning of the
+submission.
+
+On any group project, every team member is expected to make a substantial
+contribution. The distribution of the work, however, is up to the team.
+
+A few specifics for the assignments.  You may:
+
+* Work with anyone in the course.
+* Share ideas with others in the course
+* Help other teams debug their code or proofs.
+
+You may NOT:
+
+* Submit a proof or code that you did not write.
+* Modify another's proof or code and claim it as your own.
+
+Using resources in addition to the course materials is encouraged. But, be sure
+to properly cite additional resources. Remember, it is NEVER acceptable to pass
+others work off as your own.
+
+Paraphrasing or quoting another's work without citing the source is a form of
+academic misconduct. Even inadvertent or unintentional misuse or appropriation
+of another's work (such as relying heavily on source material that is not
+acknowledged) is considered plagiarism. If you have any questions about using
+and citing sources, you are expected to ask for clarification. My rule of thumb
+is if I am in doubt, I cite.
+
+By participating in this class, you agree to abide by the [student code of
+conduct](http://www.montana.edu/policy/student_conduct/).  Please review the
+policy.
+
+## Classroom Etiquette
+
+Except for note taking and coding, please keep electronic devices off during
+class, they can be distractions to other students. Disruptions to the class will
+result in you being asked to leave the lecture and will negatively impact your
+grade.
+
+## Special needs information
+
+If you have a documented disability for which you are or may be requesting an
+accommodation(s), you are encouraged to contact me and Disabled
+Student Services as soon as possible.
