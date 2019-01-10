@@ -242,3 +242,37 @@ grade.
 If you have a documented disability for which you are or may be requesting an
 accommodation(s), you are encouraged to contact me and Disabled
 Student Services as soon as possible.
+
+## Additional Happenings
+
+Want to learn even more about computational geometry?! While not in any way
+required as part of the class, please, feel free to participate in any of the
+fun happenings of the [CompTaG](https://www.cs.montana.edu/comptag/) research
+group!  We are a very active group and there are lots of opportunities for you
+to get involved if you would like.  All events take place at Faculty Court 23
+(CompTaG research house).
+
+* Every Tue 14:00-17:30 CompTaG hosts a Prove-a-thon.  We use the time to work
+  on research problems in Computational Geometry (and Topology).  Feel free to
+  come by and find out what we are working on.
+
+* Every Wed 15:00-15:50 CompTaG hosts a research seminar.  We cover interesting
+  research papers.  Usually, we cover about 1 paper every 2-3 weeks, but focus
+  on understanding content over covering a lot of material.  Feel free to join
+  up or enrolls in CSCI X94 for credit.
+
+* Every Fri 14:00-17:30 CompTaG hosts a Hack-a-thon.  We use the time to work on
+  code related projects.  Feel free to come by and start working with
+  [CGAL](https://www.cgal.org/) or try implementing some of the algorithms that
+  we are learning in class.
+
+You can also check out research papers.  Some of the best conferences are:
+
+* Symposium on Computational Geometry (SoCG)
+* Symposium on Discrete Algorithms (SoDA)
+* Symposium on Theory of Computing (STOC)
+* Foundations of Computer Science (FoCS)
+* European Symposium on Algorithms (ESA)
+
+But, let me know if you have a specific interest and I can point you in a
+direction to help you get started.
