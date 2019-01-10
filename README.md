@@ -40,20 +40,13 @@ David L. Millman, Ph.D.
 
 Required:
 
-* [Computational Geometry: Algorithms and
-  Applications](https://link.springer.com/book/10.1007%2F978-3-540-77974-2) by
-  Mark de Berg, Otfried Cheong, Marc van Kreveld, Mark Overmars (CGAA in reading below).
+* [Computational Geometry: Algorithms and Applications](https://link.springer.com/book/10.1007%2F978-3-540-77974-2) by Mark de Berg, Otfried Cheong, Marc van Kreveld, Mark Overmars (CGAA in reading below).
 
 Optional but recommended:
 
-* [David Mount's lecture
-  notes](http://www.cs.umd.edu/class/fall2014/cmsc754/Lects/cmsc754-fall14-lects.pdf) (DMLN in reading below)
-* [Discrete and Computational
-  Geometry](https://press.princeton.edu/titles/9489.html) by Satyan L. Devadoss
-  and Joseph O'Rourke
-* [Computational Geometry in C (Second
-  Edition)](https://cs.smith.edu/~jorourke/books/compgeom.html) by Joseph
-  O'Rourke
+* [David Mount's lecture notes](http://www.cs.umd.edu/class/fall2014/cmsc754/Lects/cmsc754-fall14-lects.pdf) (DMLN in reading below)
+* [Discrete and Computational Geometry](https://press.princeton.edu/titles/9489.html) by Satyan L. Devadoss and Joseph O'Rourke
+* [Computational Geometry in C (Second Edition)](https://cs.smith.edu/~jorourke/books/compgeom.html) by Joseph O'Rourke
 
 ## Class schedule
 
