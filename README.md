@@ -58,7 +58,7 @@ in class.
 
 | Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 1/10 | Intro                                                                             |                                |                                | DMLN L1, CGAA Ch 1                         |
+| 1/10 | [Intro](./notes/2019-01-10.pdf)                                                   |                                |                                | DMLN L1, CGAA Ch 1                         |
 |      |                                                                                   |                                |                                |                                            |
 | 1/15 | Convex Hull                                                                       |                                |                                | DMLN L2, CGAA Ch 1.1                       |
 | 1/17 | Convex Hull                                                                       | Homework 1                     |                                | DMLN L3                                    |
