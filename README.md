@@ -58,15 +58,15 @@ in class.
 
 | Date | Description                                                                       | Assigned                           | Due                               | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|------------------------------------|-----------------------------------|--------------------------------------------|
-| 1/10 | [Intro](./notes/2019-01-10.pdf)                                                   |                                    |                                   | DMLN L1, CGAA Ch 1                         |
+| 1/10 | [Intro](./notes/2019-01-10.pdf)                                                   |                                    |                                   | DMLN L1, CGAA 1                            |
 |      |                                                                                   |                                    |                                   |                                            |
-| 1/15 | [Convex Hull](./notes/2019-01-15.pdf)                                             |                                    |                                   | DMLN L2, CGAA Ch 1.1                       |
-| 1/17 | Convex Hull                                                                       | [Homework 1](./homeworks/hw01.pdf) |                                   | DMLN L3                                    |
+| 1/15 | [Convex Hull](./notes/2019-01-15.pdf)                                             |                                    |                                   | DMLN L3, CGAA 1.1                          |
+| 1/17 | Convex Hull                                                                       | [Homework 1](./homeworks/hw01.pdf) |                                   | DMLN L4                                    |
 |      |                                                                                   |                                    |                                   |                                            |
-| 1/22 |                                                                                   |                                    |                                   |                                            |
-| 1/24 |                                                                                   |                                    | [Homework 1](./homeworks/hw01.pdf)|                                            |
+| 1/22 | Line Segment Intersection                                                         |                                    |                                   | DMLN L5, CGAA 2.1                          |
+| 1/24 | DCEL & Subdivision Overlay                                                        |                                    | [Homework 1](./homeworks/hw01.pdf)| DMLN L24, CGAA 2.2-.3                      |
 |      |                                                                                   |                                    |                                   |                                            |
-| 1/29 |                                                                                   | Homework 2                         |                                   |                                            |
+| 1/29 | Polygon Triangulation                                                             | Homework 2                         |                                   | DMLN L6, CGAA 3                            |
 | 1/31 |                                                                                   |                                    |                                   |                                            |
 
 ### Feb
@@ -125,7 +125,6 @@ in class.
 
 ### Potential Upcoming Topics:
 
-* Week 2: Line Segment Intersections
 * Week 3: Polygon Triangulations
 * Week 4: Point Location
 * Week 5: Voronoi Diagrams & Delauney Triangulations
