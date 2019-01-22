@@ -61,7 +61,7 @@ in class.
 | 1/10 | [Intro](./notes/2019-01-10.pdf)                                                   |                                    |                                   | DMLN L1, CGAA 1                            |
 |      |                                                                                   |                                    |                                   |                                            |
 | 1/15 | [Convex Hull](./notes/2019-01-15.pdf)                                             |                                    |                                   | DMLN L3, CGAA 1.1                          |
-| 1/17 | Convex Hull                                                                       | [Homework 1](./homeworks/hw01.pdf) |                                   | DMLN L4                                    |
+| 1/17 | [Convex Hull](./notes/2019-01-17.pdf)                                             | [Homework 1](./homeworks/hw01.pdf) |                                   | DMLN L4                                    |
 |      |                                                                                   |                                    |                                   |                                            |
 | 1/22 | Line Segment Intersection                                                         |                                    |                                   | DMLN L5, CGAA 2.1                          |
 | 1/24 | DCEL & Subdivision Overlay                                                        |                                    | [Homework 1](./homeworks/hw01.pdf)| DMLN L24, CGAA 2.2-.3                      |
