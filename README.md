@@ -64,26 +64,26 @@ in class.
 | 1/17 | [Convex Hull](./notes/2019-01-17.pdf)                                             | [Homework 1](./homeworks/hw01.pdf) |                                   | DMLN L4                                    |
 |      |                                                                                   |                                    |                                   |                                            |
 | 1/22 | [Line Segment Intersection](./notes/2019-01-22.pdf)                               |                                    |                                   | DMLN L5, CGAA 2.1                          |
-| 1/24 | DCEL & Subdivision Overlay                                                        |                                    | [Homework 1](./homeworks/hw01.pdf)| DMLN L24, CGAA 2.2-.3                      |
+| 1/24 | [DCEL & Subdivision Overlay](./notes/2019-01-24.pdf)                              |                                    | [Homework 1](./homeworks/hw01.pdf)| DMLN L24, CGAA 2.2-.3                      |
 |      |                                                                                   |                                    |                                   |                                            |
-| 1/29 | Polygon Triangulation                                                             | Homework 2                         |                                   | DMLN L6, CGAA 3                            |
-| 1/31 |                                                                                   |                                    |                                   |                                            |
+| 1/29 | Polygon Triangulation (Part 1)                                                    | [Homework 2](./homeworks/hw02.pdf) |                                   | DMLN L6, CGAA 3                            |
+| 1/31 | Polygon Triangulation (Part 2)                                                    |                                    |                                   |                                            |
 
 ### Feb
 
-| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 2/05 |                                                                                   |                                | Homework 2                     |                                            |
-| 2/07 |                                                                                   |                                |                                |                                            |
-|      |                                                                                   |                                |                                |                                            |
-| 2/12 | Exam 1                                                                            | Homework 3                     |                                |                                            |
-| 2/14 |                                                                                   |                                |                                |                                            |
-|      |                                                                                   |                                |                                |                                            |
-| 2/19 |                                                                                   |                                | Homework 3                     |                                            |
-| 2/21 |                                                                                   |                                |                                |                                            |
-|      |                                                                                   |                                |                                |                                            |
-| 2/26 |                                                                                   | Homework 4                     |                                |                                            |
-| 2/28 |                                                                                   |                                |                                |                                            |
+| Date | Description                                                                       | Assigned                       | Due                                   | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|--------------------------------|---------------------------------------|--------------------------------------------|
+| 2/05 |                                                                                   |                                | [Homework 2](./homeworks/hw02.pdf)    |                                        |
+| 2/07 |                                                                                   |                                |                                       |                                            |
+|      |                                                                                   |                                |                                       |                                            |
+| 2/12 | Exam 1                                                                            | Homework 3                     |                                       |                                            |
+| 2/14 |                                                                                   |                                |                                       |                                            |
+|      |                                                                                   |                                |                                       |                                            |
+| 2/19 |                                                                                   |                                | Homework 3                            |                                            |
+| 2/21 |                                                                                   |                                |                                       |                                            |
+|      |                                                                                   |                                |                                       |                                            |
+| 2/26 |                                                                                   | Homework 4                     |                                       |                                            |
+| 2/28 |                                                                                   |                                |                                       |                                            |
 
 ### March
 
