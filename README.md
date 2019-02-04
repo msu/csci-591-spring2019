@@ -73,8 +73,8 @@ in class.
 
 | Date | Description                                                                       | Assigned                       | Due                                   | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|--------------------------------|---------------------------------------|--------------------------------------------|
-| 2/05 |                                                                                   |                                | [Homework 2](./homeworks/hw02.pdf)    |                                        |
-| 2/07 |                                                                                   |                                |                                       |                                            |
+| 2/05 | Trapezoidal Maps                                                                  |                                | [Homework 2](./homeworks/hw02.pdf)    | DMLN L9, GCAA 6.1-.2                       |
+| 2/07 | Point Location                                                                    |                                |                                       | DMLN L10, CGAA 6.1-.2                      |
 |      |                                                                                   |                                |                                       |                                            |
 | 2/12 | Exam 1                                                                            | Homework 3                     |                                       |                                            |
 | 2/14 |                                                                                   |                                |                                       |                                            |
@@ -125,7 +125,6 @@ in class.
 
 ### Potential Upcoming Topics:
 
-* Week 4: Point Location
 * Week 5: Voronoi Diagrams & Delauney Triangulations
 * Week 6: Model of Computation/Geometric Robustness
 * Week 7: Point/Line Duality
