@@ -67,7 +67,7 @@ in class.
 | 1/24 | [DCEL & Subdivision Overlay](./notes/2019-01-24.pdf)                              |                                    | [Homework 1](./homeworks/hw01.pdf)| DMLN L24, CGAA 2.2-.3                      |
 |      |                                                                                   |                                    |                                   |                                            |
 | 1/29 | [Polygon Triangulation](./notes/2019-01-29.pdf)                                   | [Homework 2](./homeworks/hw02.pdf) |                                   | DMLN L6, CGAA 3.2                          |
-| 1/31 | Monotone subdivision and Art Galleries                                            |                                    |                                   | CGAA 3.1-.2                                |
+| 1/31 | [Monotone subdivision and Art Galleries](./notes/2019-01-31.pdf)                  |                                    |                                   | CGAA 3.1-.2                                |
 
 ### Feb
 
