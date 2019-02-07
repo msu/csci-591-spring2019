@@ -73,8 +73,8 @@ in class.
 
 | Date | Description                                                                       | Assigned                       | Due                                   | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|--------------------------------|---------------------------------------|--------------------------------------------|
-| 2/05 | Trapezoidal Maps                                                                  |                                | [Homework 2](./homeworks/hw02.pdf)    | DMLN L9, GCAA 6.1-.2                       |
-| 2/07 | Point Location                                                                    |                                |                                       | DMLN L10, CGAA 6.1-.2                      |
+| 2/05 | [Trapezoidal Maps](./notes/2019-02-05.pdf)                                        |                                | [Homework 2](./homeworks/hw02.pdf)    | DMLN L9, GCAA 6.1-.2                       |
+| 2/07 | Trap Map & Point Location                                                         |                                |                                       | DMLN L10, CGAA 6.1-.2                      |
 |      |                                                                                   |                                |                                       |                                            |
 | 2/12 | Exam 1                                                                            | Homework 3                     |                                       |                                            |
 | 2/14 |                                                                                   |                                |                                       |                                            |
