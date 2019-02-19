@@ -74,48 +74,48 @@ in class.
 | Date | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
 | 2/05 | [Trapezoidal Maps](./notes/2019-02-05.pdf)                                        |                                    | [Homework 2](./homeworks/hw02.pdf)    | DMLN L9, GCAA 6.1-.2                       |
-| 2/07 | [Trap Map & Point Location](./2019-02-07.pdf)                                     |                                    |                                       | DMLN L10, CGAA 6.1-.2                      |
+| 2/07 | [Trap Map & Point Location](./notes/2019-02-07.pdf)                               |                                    |                                       | DMLN L10, CGAA 6.1-.2                      |
 |      |                                                                                   |                                    |                                       |                                            |
 | 2/12 | Exam 1                                                                            | [Homework 3](./homeworks/hw03.pdf) |                                       |                                            |
-| 2/14 |                                                                                   |                                    |                                       |                                            |
+| 2/14 | Exam Review & [Half plane intersection](./notes/2019-02-14.pdf)                   |                                    |                                       | DMLN L7, CGAA 4.2                          |
 |      |                                                                                   |                                    |                                       |                                            |
-| 2/19 |                                                                                   |                                    | [Homework 3](./homeworks/hw03.pdf)    |                                            |
-| 2/21 |                                                                                   |                                    |                                       |                                            |
+| 2/19 | Intersection and Duality                                                          |                                    | [Homework 3](./homeworks/hw03.pdf)    | DMLN L7, CGAA 8.2                          |
+| 2/21 | Linear Programming                                                                |                                    |                                       | DMLN L8, CGAA 4.3-.6                       |
 |      |                                                                                   |                                    |                                       |                                            |
-| 2/26 |                                                                                   | Homework 4                         |                                       |                                            |
-| 2/28 |                                                                                   |                                    |                                       |                                            |
+| 2/26 | Voronoi diagrams (Fortunes Algo)                                                  | Homework 4                         |                                       | DMLN L11, CGAA 7.1-.2                      |
+| 2/28 | Delaunay triangulation properties                                                 |                                    |                                       | DMLN L12, CGAA 9.1-.2                      |
 
 ### March
 
 | Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 3/05 |                                                                                   |                                | Homework 4                     |                                            |
-| 3/07 |                                                                                   |                                |                                |                                            |
+| 3/05 | Delaunay triangulation randomized construction                                    |                                | Homework 4                     | DMLN L13, CGAA 9.3-.4                      |
+| 3/07 | Hulls, Envelopes, Del, & Voronoi                                                  |                                |                                | DMLN L16, CGAA 11.5                        |
 |      |                                                                                   |                                |                                |                                            |
 | 3/12 | Exam 2                                                                            |                                |                                |                                            |
-| 3/14 |                                                                                   | Homework 5                     |                                |                                            |
+| 3/14 | Motion Planning                                                                   | Homework 5                     |                                |                                            |
 |      |                                                                                   |                                |                                |                                            |
 | 3/19 | NO CLASS (SPRING BREAK)                                                           |                                |                                |                                            |
 | 3/21 | NO CLASS (SPRING BREAK)                                                           |                                |                                |                                            |
 |      |                                                                                   |                                |                                |                                            |
-| 3/26 |                                                                                   |                                |                                |                                            |
-| 3/28 |                                                                                   |                                | Homework 5                     |                                            |
+| 3/26 | Arrangements                                                                      |                                |                                |                                            |
+| 3/28 | Applications of Arrangements                                                      |                                | Homework 5                     |                                            |
 
 ### April
 
 | Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 4/02 |                                                                                   | Homework 6                     |                                |                                            |
-| 4/04 |                                                                                   |                                |                                |                                            |
+| 4/02 | Well separated pair decomposition (WSPD)                                          | Homework 6                     |                                |                                            |
+| 4/04 | Applications of WSPD                                                              |                                |                                |                                            |
 |      |                                                                                   |                                |                                |                                            |
-| 4/09 |                                                                                   |                                | Homework 6                     |                                            |
-| 4/11 |                                                                                   |                                |                                |                                            |
+| 4/09 | Orthogonal Range searching & KD tree                                              |                                | Homework 6                     |                                            |
+| 4/11 | Orthogonal Range trees                                                            |                                |                                |                                            |
 |      |                                                                                   |                                |                                |                                            |
 | 4/16 |                                                                                   | Homework 7                     |                                |                                            |
 | 4/18 |                                                                                   |                                |                                |                                            |
 |      |                                                                                   |                                |                                |                                            |
-| 4/23 |                                                                                   |                                | Homework 7                     |                                            |
-| 4/25 |                                                                                   |                                |                                |                                            |
+| 4/23 | Geometric sampling, VC-dimension, & Applications                                  |                                | Homework 7                     |                                            |
+| 4/25 | Coresets                                                                          |                                |                                | DMLN L36                                   |
 
 ### May
 
@@ -125,16 +125,9 @@ in class.
 
 ### Potential Upcoming Topics:
 
-* Week 5: Voronoi Diagrams & Delauney Triangulations
-* Week 6: Model of Computation/Geometric Robustness
-* Week 7: Point/Line Duality
-* Week 8: Cake Cutting
-* Week 9: Line Arrangements
-* Week 10: Range queries
-* Week 11: Approximate Nearest Neighbors
-* Week 12: Randomized Incremental Constructions
-* Week 13: Curve & Surface Reconstruction
-* Week 14: Final Group Presentations
+* Cake Cutting
+* Approximate Nearest Neighbors
+* Curve & Surface Reconstruction
 
 ## Evaluation
 
