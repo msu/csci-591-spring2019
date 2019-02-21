@@ -79,7 +79,7 @@ in class.
 | 2/12 | Exam 1                                                                            | [Homework 3](./homeworks/hw03.pdf) |                                       |                                            |
 | 2/14 | Exam Review & [Half plane intersection](./notes/2019-02-14.pdf)                   |                                    |                                       | DMLN L7, CGAA 4.2                          |
 |      |                                                                                   |                                    |                                       |                                            |
-| 2/19 | Intersection and Duality                                                          |                                    | [Homework 3](./homeworks/hw03.pdf)    | DMLN L7, CGAA 8.2                          |
+| 2/19 | [Intersection and Duality](./notes/2019-02-19.pdf)                                |                                    | [Homework 3](./homeworks/hw03.pdf)    | DMLN L7, CGAA 8.2                          |
 | 2/21 | Linear Programming                                                                |                                    |                                       | DMLN L8, CGAA 4.3-.6                       |
 |      |                                                                                   |                                    |                                       |                                            |
 | 2/26 | Voronoi diagrams (Fortunes Algo)                                                  | Homework 4                         |                                       | DMLN L11, CGAA 7.1-.2                      |
