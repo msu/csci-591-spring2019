@@ -80,9 +80,9 @@ in class.
 | 2/14 | Exam Review & [Half plane intersection](./notes/2019-02-14.pdf)                   |                                    |                                       | DMLN L7, CGAA 4.2                          |
 |      |                                                                                   |                                    |                                       |                                            |
 | 2/19 | [Intersection and Duality](./notes/2019-02-19.pdf)                                |                                    | [Homework 3](./homeworks/hw03.pdf)    | DMLN L7, CGAA 8.2                          |
-| 2/21 | Linear Programming                                                                |                                    |                                       | DMLN L8, CGAA 4.3-.6                       |
+| 2/21 | [Linear Programming](./notes/2019-02-21.pdf)                                      |                                    |                                       | DMLN L8, CGAA 4.3-.6                       |
 |      |                                                                                   |                                    |                                       |                                            |
-| 2/26 | Voronoi diagrams (Fortunes Algo)                                                  | [Homework 4](./homeworks/hw04.pdf) |                                       | DMLN L11, CGAA 7.1-.2                      |
+| 2/26 | [Voronoi diagrams](./notes/2019-02-26.pdf)                                        | [Homework 4](./homeworks/hw04.pdf) |                                       | DMLN L11, CGAA 7.1-.2                      |
 | 2/28 | Delaunay triangulation properties                                                 |                                    |                                       | DMLN L12, CGAA 9.1-.2                      |
 
 ### March
