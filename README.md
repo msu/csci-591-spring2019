@@ -89,7 +89,7 @@ in class.
 
 | Date | Description                                                                       | Assigned                       | Due                                       | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|--------------------------------|-------------------------------------------|--------------------------------------------|
-| 3/05 | Delaunay triangulation properties                                                 |                                | [Homework 4](./homeworks/hw04.pdf)        | DMLN L12, CGAA 9.1-.2                      |
+| 3/05 | [Delaunay triangulation properties](./notes/2019-03-05.pdf)                       |                                | [Homework 4](./homeworks/hw04.pdf)        | DMLN L12, CGAA 9.1-.2                      |
 | 3/07 | Delaunay triangulation randomized construction                                    |                                |                                           | DMLN L13, CGAA 9.3-.4                      |
 |      |                                                                                   |                                |                                           |                                            |
 | 3/12 | Exam 2                                                                            |                                |                                           |                                            |
