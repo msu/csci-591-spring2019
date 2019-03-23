@@ -83,23 +83,23 @@ in class.
 | 2/21 | [Linear Programming](./notes/2019-02-21.pdf)                                      |                                    |                                       | DMLN L8, CGAA 4.3-.6                       |
 |      |                                                                                   |                                    |                                       |                                            |
 | 2/26 | [Voronoi diagrams](./notes/2019-02-26.pdf)                                        | [Homework 4](./homeworks/hw04.pdf) |                                       | DMLN L11, CGAA 7.1-.2                      |
-| 2/28 | [Fortunes algorithm](./notes/2019-02-28.pdf)                                      |                                    |                                       | DMLN L11, CGAA 7.1-.2                      |
+| 2/28 | [Fortune's algorithm](./notes/2019-02-28.pdf)                                     |                                    |                                       | DMLN L11, CGAA 7.1-.2                      |
 
 ### March
 
-| Date | Description                                                                       | Assigned                       | Due                                       | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|--------------------------------|-------------------------------------------|--------------------------------------------|
-| 3/05 | [Delaunay triangulation properties](./notes/2019-03-05.pdf)                       |                                | [Homework 4](./homeworks/hw04.pdf)        | DMLN L12, CGAA 9.1-.2                      |
-| 3/07 | Delaunay triangulation randomized construction                                    |                                |                                           | DMLN L13, CGAA 9.3-.4                      |
-|      |                                                                                   |                                |                                           |                                            |
-| 3/12 | Exam 2                                                                            |                                |                                           |                                            |
-| 3/14 | Hulls, Envelopes, Del, & Voronoi                                                  | Homework 5                     |                                           | DMLN L16, CGAA 11.5                        |
-|      |                                                                                   |                                |                                           |                                            |
-| 3/19 | NO CLASS (SPRING BREAK)                                                           |                                |                                           |                                            |
-| 3/21 | NO CLASS (SPRING BREAK)                                                           |                                |                                           |                                            |
-|      |                                                                                   |                                |                                           |                                            |
-| 3/26 | Arrangements                                                                      |                                |                                           |                                            |
-| 3/28 | Applications of Arrangements                                                      |                                | Homework 5                                |                                            |
+| Date | Description                                                                       | Assigned                           | Due                                       | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|-------------------------------------------|--------------------------------------------|
+| 3/05 | [Delaunay triangulation properties](./notes/2019-03-05.pdf)                       |                                    | [Homework 4](./homeworks/hw04.pdf)        | DMLN L12, CGAA 9.1-.2                      |
+| 3/07 | Delaunay triangulation randomized construction                                    |                                    |                                           | DMLN L13, CGAA 9.3-.4                      |
+|      |                                                                                   |                                    |                                           |                                            |
+| 3/12 | Exam 2                                                                            |                                    |                                           |                                            |
+| 3/14 | Hulls, Envelopes, Del, & Voronoi                                                  | [Homework 5](./homeworks/hw05.pdf) |                                           | DMLN L16, CGAA 11.5                        |
+|      |                                                                                   |                                    |                                           |                                            |
+| 3/19 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
+| 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
+|      |                                                                                   |                                    |                                           |                                            |
+| 3/26 | Arrangements                                                                      |                                    |                                           |                                            |
+| 3/28 | Applications of Arrangements                                                      |                                    | [Homework 5](./Homeworks/hw05.pdf)        |                                            |
 
 ### April
 
