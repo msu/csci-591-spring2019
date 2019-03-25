@@ -99,7 +99,7 @@ in class.
 | 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
 |      |                                                                                   |                                    |                                           |                                            |
 | 3/26 | Arrangements                                                                      |                                    |                                           |                                            |
-| 3/28 | Applications of Arrangements                                                      |                                    | [Homework 5](./Homeworks/hw05.pdf)        |                                            |
+| 3/28 | Applications of Arrangements                                                      |                                    | [Homework 5](./homeworks/hw05.pdf)        |                                            |
 
 ### April
 
