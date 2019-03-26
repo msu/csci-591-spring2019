@@ -93,35 +93,35 @@ in class.
 | 3/07 | [Delaunay triangulation RIC](./notes/2019-03-07.pdf)                              |                                    |                                           | DMLN L13, CGAA 9.3-.4                      |
 |      |                                                                                   |                                    |                                           |                                            |
 | 3/12 | Exam 2                                                                            |                                    |                                           |                                            |
-| 3/14 | Exam Review & [Discrete Voronoi Diagram](./notes/2019-03-14.pdf)                  | [Homework 5](./homeworks/hw05.pdf) |                                           | DMLN L16, CGAA 11.5                        |
+| 3/14 | Exam Review & [Discrete Voronoi Diagram](./notes/2019-03-14.pdf)                  | [Homework 5](./homeworks/hw05.pdf) |                                           |                                            |
 |      |                                                                                   |                                    |                                           |                                            |
 | 3/19 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
 | 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
 |      |                                                                                   |                                    |                                           |                                            |
-| 3/26 | Hulls, Envelopes, Del, & Voronoi                                                  |                                    |                                           |                                            |
+| 3/26 | Hulls, Envelopes, Del, & Voronoi                                                  |                                    |                                           | DMLN L16, CGAA 11.5                        |
 | 3/28 | Motion Planning                                                                   |                                    | [Homework 5](./homeworks/hw05.pdf)        |                                            |
 
 ### April
 
-| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 4/02 | Arrangements                                                                      | Homework 6                     |                                |                                            |
-| 4/04 | Applications of Arrangements                                                      |                                |                                |                                            |
-|      |                                                                                   |                                |                                |                                            |
-| 4/09 | Orthogonal Range searching & KD tree                                              |                                | Homework 6                     |                                            |
-| 4/11 | Orthogonal Range trees                                                            |                                |                                |                                            |
-|      |                                                                                   |                                |                                |                                            |
-| 4/16 | Well separated pair decomposition (WSPD)                                          | Homework 7                     |                                |                                            |
-| 4/18 | Applications of WSPD                                                              |                                |                                |                                            |
-|      |                                                                                   |                                |                                |                                            |
-| 4/23 | Geometric sampling, VC-dimension, & Applications                                  |                                | Homework 7                     |                                            |
-| 4/25 | Coresets                                                                          |                                |                                | DMLN L36                                   |
+| Date | Description                                                                       | Assigned                           | Due                            | Proj | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|--------------------------------|------|--------------------------------------------|
+| 4/02 | Arrangements                                                                      | Homework 6                         |                                |  X   |                                            |
+| 4/04 | Applications of Arrangements                                                      |                                    |                                |      |                                            |
+|      |                                                                                   |                                    |                                |      |                                            |
+| 4/09 | Orthogonal Range searching & KD tree                                              |                                    | Homework 6                     |  X   |                                            |
+| 4/11 | Orthogonal Range trees                                                            |                                    |                                |      |                                            |
+|      |                                                                                   |                                    |                                |      |                                            |
+| 4/16 | Well separated pair decomposition (WSPD)                                          | Homework 7                         |                                |  X   |                                            |
+| 4/18 | Applications of WSPD                                                              |                                    |                                |      |                                            |
+|      |                                                                                   |                                    |                                |      |                                            |
+| 4/23 | Geometric sampling, VC-dimension, & Applications                                  |                                    | Homework 7                     |  X   |                                            |
+| 4/25 | Coresets                                                                          |                                    |                                |      | DMLN L36                                   |
 
 ### May
 
-| Date | Description                                                                       | Assigned                       | Due                            | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------------------|
-| 5/02 | (Finals week) 12:00-13:50                                                         |                                |                                |                                            |
+| Date | Description                                                                       | Assigned                           | Due                            | Proj | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|--------------------------------|------|--------------------------------------------|
+| 5/02 | (Finals week) 12:00-13:50                                                         |                                    |                                |  X   |                                             |
 
 ### Potential Upcoming Topics:
 
@@ -133,7 +133,7 @@ in class.
 
 Your grade for this class will be determined by:
 
-* 30% Group Project
+* 30% [Group Project](./projs/final-proj.pdf)
 * 40% Homework (lowest homework is dropped)
 * 15% Exam 1
 * 15% Exam 2
