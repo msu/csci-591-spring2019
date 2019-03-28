@@ -98,8 +98,8 @@ in class.
 | 3/19 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
 | 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
 |      |                                                                                   |                                    |                                           |                                            |
-| 3/26 | Hulls, Envelopes, Del, & Voronoi                                                  |                                    |                                           | DMLN L16, CGAA 11.5                        |
-| 3/28 | Motion Planning                                                                   |                                    | [Homework 5](./homeworks/hw05.pdf)        |                                            |
+| 3/26 | [Hulls, Envelopes, Del, & Voronoi](./notes/2019-03-26.pdf)                        |                                    |                                           | DMLN L16, CGAA 11.5                        |
+| 3/28 | Motion Planning                                                                   |                                    | [Homework 5](./homeworks/hw05.pdf)        | DMLN L18, CGAA 13                          |
 
 ### April
 
