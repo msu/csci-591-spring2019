@@ -105,8 +105,8 @@ in class.
 
 | Date | Description                                                                       | Assigned                           | Due                            | Proj | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|------------------------------------|--------------------------------|------|--------------------------------------------|
-| 4/02 | Arrangements                                                                      | Homework 6                         |                                |  X   |                                            |
-| 4/04 | Applications of Arrangements                                                      |                                    |                                |      |                                            |
+| 4/02 | Arrangements                                                                      | Homework 6                         |                                |  X   | DMLN L14, CGAA 8.3                         |
+| 4/04 | Applications of Arrangements                                                      |                                    |                                |      | DMLN L15                                   |
 |      |                                                                                   |                                    |                                |      |                                            |
 | 4/09 | Orthogonal Range searching & KD tree                                              |                                    | Homework 6                     |  X   |                                            |
 | 4/11 | Orthogonal Range trees                                                            |                                    |                                |      |                                            |
