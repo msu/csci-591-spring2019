@@ -56,18 +56,18 @@ in class.
 
 ### Jan
 
-| Date | Description                                                                       | Assigned                           | Due                               | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|------------------------------------|-----------------------------------|--------------------------------------------|
-| 1/10 | [Intro](./notes/2019-01-10.pdf)                                                   |                                    |                                   | DMLN L1, CGAA 1                            |
-|      |                                                                                   |                                    |                                   |                                            |
-| 1/15 | [Convex Hull](./notes/2019-01-15.pdf)                                             |                                    |                                   | DMLN L3, CGAA 1.1                          |
-| 1/17 | [Convex Hull](./notes/2019-01-17.pdf)                                             | [Homework 1](./homeworks/hw01.pdf) |                                   | DMLN L4                                    |
-|      |                                                                                   |                                    |                                   |                                            |
-| 1/22 | [Line Segment Intersection](./notes/2019-01-22.pdf)                               |                                    |                                   | DMLN L5, CGAA 2.1                          |
-| 1/24 | [DCEL & Subdivision Overlay](./notes/2019-01-24.pdf)                              |                                    | [Homework 1](./homeworks/hw01.pdf)| DMLN L24, CGAA 2.2-.3                      |
-|      |                                                                                   |                                    |                                   |                                            |
-| 1/29 | [Polygon Triangulation](./notes/2019-01-29.pdf)                                   | [Homework 2](./homeworks/hw02.pdf) |                                   | DMLN L6, CGAA 3.2                          |
-| 1/31 | [Monotone subdivision and Art Galleries](./notes/2019-01-31.pdf)                  |                                    |                                   | CGAA 3.1-.2                                |
+| Date | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
+| 1/10 | [Intro](./notes/2019-01-10.pdf)                                                   |                                    |                                       | DMLN L1, CGAA 1                            |
+|      |                                                                                   |                                    |                                       |                                            |
+| 1/15 | [Convex Hull](./notes/2019-01-15.pdf)                                             |                                    |                                       | DMLN L3, CGAA 1.1                          |
+| 1/17 | [Convex Hull](./notes/2019-01-17.pdf)                                             | [Homework 1](./homeworks/hw01.pdf) |                                       | DMLN L4                                    |
+|      |                                                                                   |                                    |                                       |                                            |
+| 1/22 | [Line Segment Intersection](./notes/2019-01-22.pdf)                               |                                    |                                       | DMLN L5, CGAA 2.1                          |
+| 1/24 | [DCEL & Subdivision Overlay](./notes/2019-01-24.pdf)                              |                                    | [Homework 1](./homeworks/hw01.pdf)    | DMLN L24, CGAA 2.2-.3                      |
+|      |                                                                                   |                                    |                                       |                                            |
+| 1/29 | [Polygon Triangulation](./notes/2019-01-29.pdf)                                   | [Homework 2](./homeworks/hw02.pdf) |                                       | DMLN L6, CGAA 3.2                          |
+| 1/31 | [Monotone subdivision and Art Galleries](./notes/2019-01-31.pdf)                  |                                    |                                       | CGAA 3.1-.2                                |
 
 ### Feb
 
@@ -87,41 +87,41 @@ in class.
 
 ### March
 
-| Date | Description                                                                       | Assigned                           | Due                                       | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|------------------------------------|-------------------------------------------|--------------------------------------------|
-| 3/05 | [Delaunay triangulation properties](./notes/2019-03-05.pdf)                       |                                    | [Homework 4](./homeworks/hw04.pdf)        | DMLN L12, CGAA 9.1-.2                      |
-| 3/07 | [Delaunay triangulation RIC](./notes/2019-03-07.pdf)                              |                                    |                                           | DMLN L13, CGAA 9.3-.4                      |
-|      |                                                                                   |                                    |                                           |                                            |
-| 3/12 | Exam 2                                                                            |                                    |                                           |                                            |
-| 3/14 | Exam Review & [Discrete Voronoi Diagram](./notes/2019-03-14.pdf)                  | [Homework 5](./homeworks/hw05.pdf) |                                           |                                            |
-|      |                                                                                   |                                    |                                           |                                            |
-| 3/19 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
-| 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                           |                                            |
-|      |                                                                                   |                                    |                                           |                                            |
-| 3/26 | [Hulls, Envelopes, Del, & Voronoi](./notes/2019-03-26.pdf)                        |                                    |                                           | DMLN L16, CGAA 11.5                        |
-| 3/28 | Motion Planning                                                                   |                                    | [Homework 5](./homeworks/hw05.pdf)        | DMLN L18, CGAA 13                          |
+| Date | Description                                                                       | Assigned                           | Due                                   | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|--------------------------------------------|
+| 3/05 | [Delaunay triangulation properties](./notes/2019-03-05.pdf)                       |                                    | [Homework 4](./homeworks/hw04.pdf)    | DMLN L12, CGAA 9.1-.2                      |
+| 3/07 | [Delaunay triangulation RIC](./notes/2019-03-07.pdf)                              |                                    |                                       | DMLN L13, CGAA 9.3-.4                      |
+|      |                                                                                   |                                    |                                       |                                            |
+| 3/12 | Exam 2                                                                            |                                    |                                       |                                            |
+| 3/14 | Exam Review & [Discrete Voronoi Diagram](./notes/2019-03-14.pdf)                  | [Homework 5](./homeworks/hw05.pdf) |                                       |                                            |
+|      |                                                                                   |                                    |                                       |                                            |
+| 3/19 | NO CLASS (SPRING BREAK)                                                           |                                    |                                       |                                            |
+| 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                       |                                            |
+|      |                                                                                   |                                    |                                       |                                            |
+| 3/26 | [Hulls, Envelopes, Del, & Voronoi](./notes/2019-03-26.pdf)                        |                                    |                                       | DMLN L16, CGAA 11.5                        |
+| 3/28 | Motion Planning                                                                   |                                    | [Homework 5](./homeworks/hw05.pdf)    | DMLN L18, CGAA 13                          |
 
 ### April
 
-| Date | Description                                                                       | Assigned                           | Due                            | Proj | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|------------------------------------|--------------------------------|------|--------------------------------------------|
-| 4/02 | Arrangements                                                                      | Homework 6                         |                                |  X   | DMLN L14, CGAA 8.3                         |
-| 4/04 | Applications of Arrangements                                                      |                                    |                                |      | DMLN L15                                   |
-|      |                                                                                   |                                    |                                |      |                                            |
-| 4/09 | Orthogonal Range searching & KD tree                                              |                                    | Homework 6                     |  X   |                                            |
-| 4/11 | Orthogonal Range trees                                                            |                                    |                                |      |                                            |
-|      |                                                                                   |                                    |                                |      |                                            |
-| 4/16 | Well separated pair decomposition (WSPD)                                          | Homework 7                         |                                |  X   |                                            |
-| 4/18 | Applications of WSPD                                                              |                                    |                                |      |                                            |
-|      |                                                                                   |                                    |                                |      |                                            |
-| 4/23 | Geometric sampling, VC-dimension, & Applications                                  |                                    | Homework 7                     |  X   |                                            |
-| 4/25 | Coresets                                                                          |                                    |                                |      | DMLN L36                                   |
+| Date | Description                                                                       | Assigned                           | Due                                   | Proj | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|------|--------------------------------------------|
+| 4/02 | Arrangements                                                                      | [Homework 6](./homeworks/hw06.pdf) |                                       |  X   | DMLN L14, CGAA 8.3                         |
+| 4/04 | Applications of Arrangements                                                      |                                    |                                       |      | DMLN L15                                   |
+|      |                                                                                   |                                    |                                       |      |                                            |
+| 4/09 | Orthogonal Range searching & KD tree                                              |                                    | [Homework 6](./homeworks/ho06.pdf)    |  X   |                                            |
+| 4/11 | Orthogonal Range trees                                                            |                                    |                                       |      |                                            |
+|      |                                                                                   |                                    |                                       |      |                                            |
+| 4/16 | Well separated pair decomposition (WSPD)                                          |  Homework 7                        |                                       |  X   |                                            |
+| 4/18 | Applications of WSPD                                                              |                                    |                                       |      |                                            |
+|      |                                                                                   |                                    |                                       |      |                                            |
+| 4/23 | Geometric sampling, VC-dimension, & Applications                                  |                                    |  Homework 7                           |  X   |                                            |
+| 4/25 | Coresets                                                                          |                                    |                                       |      | DMLN L36                                   |
 
 ### May
 
-| Date | Description                                                                       | Assigned                           | Due                            | Proj | Recommended Reading                        |
-|------|-----------------------------------------------------------------------------------|------------------------------------|--------------------------------|------|--------------------------------------------|
-| 5/02 | (Finals week) 12:00-13:50                                                         |                                    |                                |  X   |                                             |
+| Date | Description                                                                       | Assigned                           | Due                                   | Proj | Recommended Reading                        |
+|------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|------|--------------------------------------------|
+| 5/02 | (Finals week) 12:00-13:50                                                         |                                    |                                       |  X   |                                            |
 
 ### Potential Upcoming Topics:
 
