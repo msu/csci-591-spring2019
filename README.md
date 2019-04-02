@@ -99,23 +99,23 @@ in class.
 | 3/21 | NO CLASS (SPRING BREAK)                                                           |                                    |                                       |                                            |
 |      |                                                                                   |                                    |                                       |                                            |
 | 3/26 | [Hulls, Envelopes, Del, & Voronoi](./notes/2019-03-26.pdf)                        |                                    |                                       | DMLN L16, CGAA 11.5                        |
-| 3/28 | Motion Planning                                                                   |                                    | [Homework 5](./homeworks/hw05.pdf)    | DMLN L18, CGAA 13                          |
+| 3/28 | [Motion Planning](./notes/2019-03-28.pdf)                                         |                                    | [Homework 5](./homeworks/hw05.pdf)    | DMLN L18, CGAA 13                          |
 
 ### April
 
 | Date | Description                                                                       | Assigned                           | Due                                   | Proj | Recommended Reading                        |
 |------|-----------------------------------------------------------------------------------|------------------------------------|---------------------------------------|------|--------------------------------------------|
-| 4/02 | Arrangements                                                                      | [Homework 6](./homeworks/hw06.pdf) |                                       |  X   | DMLN L14, CGAA 8.3                         |
-| 4/04 | Applications of Arrangements                                                      |                                    |                                       |      | DMLN L15                                   |
+| 4/02 |  Arrangements                                                                     | [Homework 6](./homeworks/hw06.pdf) |                                       |  X   | DMLN L14, CGAA 8.3                         |
+| 4/04 |  Applications of Arrangements                                                     |                                    |                                       |      | DMLN L15                                   |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/09 | Orthogonal Range searching & KD tree                                              |                                    | [Homework 6](./homeworks/ho06.pdf)    |  X   |                                            |
-| 4/11 | Orthogonal Range trees                                                            |                                    |                                       |      |                                            |
+| 4/09 |  Orthogonal Range searching & KD tree                                             |                                    | [Homework 6](./homeworks/ho06.pdf)    |  X   |                                            |
+| 4/11 |  Orthogonal Range trees                                                           |                                    |                                       |      |                                            |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/16 | Well separated pair decomposition (WSPD)                                          |  Homework 7                        |                                       |  X   |                                            |
-| 4/18 | Applications of WSPD                                                              |                                    |                                       |      |                                            |
+| 4/16 |  Well separated pair decomposition (WSPD)                                         |  Homework 7                        |                                       |  X   |                                            |
+| 4/18 |  Applications of WSPD                                                             |                                    |                                       |      |                                            |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/23 | Geometric sampling, VC-dimension, & Applications                                  |                                    |  Homework 7                           |  X   |                                            |
-| 4/25 | Coresets                                                                          |                                    |                                       |      | DMLN L36                                   |
+| 4/23 |  Geometric sampling, VC-dimension, & Applications                                 |                                    |  Homework 7                           |  X   |                                            |
+| 4/25 |  Coresets                                                                         |                                    |                                       |      | DMLN L36                                   |
 
 ### May
 
