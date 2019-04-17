@@ -108,13 +108,13 @@ in class.
 | 4/02 | [Arrangements](./notes/2019-04-02.pdf)                                            | [Homework 6](./homeworks/hw06.pdf) |                                       |  X   | DMLN L14, CGAA 8.3                         |
 | 4/04 | [Applications of Arrangements](./notes/2019-04-04.pdf)                            |                                    |                                       |      | DMLN L15, CGAA 8.4                         |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/09 | [Orthogonal Range searching & KD tree](./notes/2019-04-09.pdf)                    |                                    | [Homework 6](./homeworks/ho06.pdf)    |  X   | DMLN L32, CGAA 5.1, 5.2                    |
+| 4/09 | [Orthogonal Range searching & KD tree](./notes/2019-04-09.pdf)                    |                                    | [Homework 6](./homeworks/hw06.pdf)    |  X   | DMLN L32, CGAA 5.1, 5.2                    |
 | 4/11 | [Orthogonal Range trees](./notes/2019-04-11.pdf)                                  |                                    |                                       |      | DMLN L33, CGAA 5.3, 5.6                    |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/16 |  Well separated pair decomposition (WSPD)                                         |  Homework 7                        |                                       |  X   | DMLN L19                                   |
+| 4/16 |  Well separated pair decomposition (WSPD)                                         | [Homework 7](./homeworks/hw07.pdf) |                                       |  X   | DMLN L19                                   |
 | 4/18 |  Applications of WSPD                                                             |                                    |                                       |      | DMLN L20                                   |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/23 |  Geometric sampling, VC-dimension, & Applications                                 |                                    |  Homework 7                           |  X   | DMLN L21                                   |
+| 4/23 |  Geometric sampling, VC-dimension, & Applications                                 |                                    | [Homework 7](./homeworks/hw07.pdf)    |  X   | DMLN L21                                   |
 | 4/25 |  Coresets                                                                         |                                    |                                       |      | DMLN L36                                   |
 
 ### May
