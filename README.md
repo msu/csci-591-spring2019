@@ -114,8 +114,8 @@ in class.
 | 4/16 | [Well separated pair decomposition (WSPD)](./notes/2019-04-16.pdf)                | [Homework 7](./homeworks/hw07.pdf) |                                       |  X   | DMLN L19                                   |
 | 4/18 | [Applications of WSPD](./notes/2019-04-18.pdf)                                    |                                    |                                       |      | DMLN L20                                   |
 |      |                                                                                   |                                    |                                       |      |                                            |
-| 4/23 |  Geometric sampling, VC-dimension, & Applications                                 |                                    | [Homework 7](./homeworks/hw07.pdf)    |  X   | DMLN L21                                   |
-| 4/25 |  Coresets                                                                         |                                    |                                       |      | DMLN L36                                   |
+| 4/23 | [Geometric sampling & VC-dimension](./notes/2019-04-23.pdf)                       |                                    | [Homework 7](./homeworks/hw07.pdf)    |  X   | DMLN L21                                   |
+| 4/25 | [Eps-Nets & Cutting Lemma](./notes/2019-04-25.pdf)                                |                                    |                                       |      | DMLN L21 & Eps-Nets and CG - J Matousek    |
 
 ### May
 
